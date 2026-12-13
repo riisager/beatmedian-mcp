@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.riisager/beatmedian",
+  "title": "BeatMedian - Google Search Console & AI Search Market Benchmarks",
+  "description": "Free anonymized Google Search Console & AI Overviews market benchmarks (IQM Index 100) via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.beatmedian.com",
+  "repository": {
+    "url": "https://github.com/riisager/beatmedian-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.beatmedian.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.beatmedian.com/api/mcp"
+    }
+  ]
+}
